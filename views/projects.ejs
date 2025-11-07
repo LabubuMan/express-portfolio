@@ -1,0 +1,22 @@
+<h2>Projects</h2>
+<% if (!projects || projects.length === 0) { %>
+  <p class="text-secondary">Coming soon! Check back later for updates on my work.</p>
+<% } else { %>
+  <div class="row g-3">
+    <% projects.forEach(p => { %>
+      <div class="col-md-4">
+        <div class="card h-100 bg-opacity-25 bg-dark text-white border-0">
+          <div class="card-body">
+            <h5 class="card-title"><%= p.name %></h5>
+            <p class="card-text"><%= p.desc %></p>
+            <% if (p.url) { %>
+              <a class="btn btn-primary btn-sm" href="<%= p.url %>" target="_blank" rel="noopener">
+                <i class="fa-brands fa-github"></i> View Repo
+              </a>
+            <% } %>
+          </div>
+        </div>
+      </div>
+    <% }); %>
+  </div>
+<% } %>

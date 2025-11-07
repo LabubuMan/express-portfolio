@@ -1,0 +1,24 @@
+<h2>Contact</h2>
+<p>Email: <a href="mailto:judah.odoom@ontariotechu.net">judah.odoom@ontariotechu.net</a></p>
+<p>Phone: <a href="tel:+16478903643">(647) 890 3643</a></p>
+<form class="mt-3" method="post" action="#" novalidate>
+  <div class="mb-3">
+    <label for="name" class="form-label">Full Name</label>
+    <input id="name" name="name" type="text" class="form-control" required>
+  </div>
+  <div class="mb-3">
+    <label for="email" class="form-label">Email</label>
+    <input id="email" name="email" type="email" class="form-control" required placeholder="name@example.com">
+  </div>
+  <div class="mb-3">
+    <label for="phone" class="form-label">Phone</label>
+    <input id="phone" name="phone" type="tel" class="form-control"
+      pattern="^(\(\d{3}\)\s?\d{3}\s?\d{4}|\d{3}[-\s]?\d{3}[-\s]?\d{4})$"
+      placeholder="(647) 890 3643">
+  </div>
+  <div class="mb-3">
+    <label for="message" class="form-label">Message</label>
+    <textarea id="message" name="message" rows="5" class="form-control" required></textarea>
+  </div>
+  <button type="submit" class="btn btn-primary"><i class="fa-regular fa-paper-plane"></i> Send</button>
+</form>

@@ -1,0 +1,18 @@
+{
+  "name": "express-portfolio",
+  "version": "1.0.0",
+  "description": "Judah Odoom - Express/EJS portfolio (Assignment 2)",
+  "private": false,
+  "type": "commonjs",
+  "scripts": { "start": "node ./bin/www", "dev": "nodemon ./bin/www" },
+  "dependencies": {
+    "cookie-parser": "^1.4.7",
+    "debug": "^4.3.7",
+    "ejs": "^3.1.10",
+    "express": "^4.19.2",
+    "express-ejs-layouts": "^2.5.1",
+    "http-errors": "^2.0.0",
+    "morgan": "^1.10.0"
+  },
+  "devDependencies": { "nodemon": "^3.1.7" }
+}

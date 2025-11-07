@@ -1,0 +1,9 @@
+:root {
+  --blue-deep: #05176B; --black: #000000; --dark-2: #292929; --text: #FFFFFF;
+}
+html, body { min-height: 100%; background: linear-gradient(180deg, var(--blue-deep), var(--black)); color: var(--text); }
+.navbar, .bg-black { background-color: rgba(0,0,0,0.85) !important; }
+.card { backdrop-filter: blur(2px); }
+a { color: #fff; } a:hover { color: #cfd8ff; }
+.btn-outline-light:hover { color: #000; }
+img.rounded { border: 2px solid rgba(255,255,255,0.6); }
